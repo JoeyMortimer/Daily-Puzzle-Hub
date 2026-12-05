@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-05",
+  "editorialNote": "Daily answers are imported on a best-effort basis, validated, and linked to the original reference. Missing results are never passed off as verified.",
+  "games": {
+    "crosswordle": {
+      "status": "guide",
+      "number": "Daily 7×7 / 9×9",
+      "hint": [
+        "Swap the scrambled letters into solved words."
+      ],
+      "answer": {
+        "type": "notice",
+        "title": "Daily grid not yet verified",
+        "value": "This is the tile-swapping Crosswordle at crosswordle.com. A validated completed board has not yet been imported. The daily solver link below may help."
+      },
+      "source": "https://crosswordle.com/"
+    },
+    "mathler": {
+      "status": "guide",
+      "number": "Daily equation",
+      "hint": [
+        "The exact equation has to match the hidden answer, not merely equal the target."
+      ],
+      "answer": {
+        "type": "notice",
+        "title": "Solution not independently verified",
+        "value": "Use the original puzzle clues or choose an independent solver. We do not invent an equation."
+      },
+      "source": "https://www.mathler.com/"
+    },
+    "wordle": {
+      "status": "verified",
+      "number": "#1995",
+      "hint": [],
+      "answer": {
+        "type": "word",
+        "value": "CRESS"
+      },
+      "source": "https://www.nytimes.com/svc/wordle/v2/2026-12-05.json"
+    },
+    "strands": {
+      "status": "missing",
+      "number": "#1007",
+      "answer": null,
+      "source": "https://walkthroughs.net/strands-answers/december-5-2026"
+    },
+    "sumplete": {
+      "status": "missing",
+      "number": "#1368",
+      "answer": null,
+      "source": "https://walkthroughs.net/sumplete-answers"
+    },
+    "pinpoint": {
+      "status": "verified",
+      "number": "#949",
+      "hint": [],
+      "answer": {
+        "type": "word",
+        "value": "Famous actors named “Tom”"
+      },
+      "source": "https://lianswers.com/linkedin/pinpoint/949-answer/",
+      "clues": [
+        "Cruise",
+        "Holland",
+        "Hardy",
+        "Hiddleston",
+        "Hanks"
+      ]
+    },
+    "crossclimb": {
+      "status": "verified",
+      "number": "#949",
+      "hint": [],
+      "answer": {
+        "type": "ladder",
+        "words": [
+          "DUKE",
+          "DUNE",
+          "DANE",
+          "DARE",
+          "DARN",
+          "EARN",
+          "EARL"
+        ],
+        "description": "Bookend phrase: DUKE EARL."
+      },
+      "source": "https://lianswers.com/linkedin/crossclimb/949-answer/"
+    },
+    "queens": {
+      "status": "verified",
+      "number": "#949",
+      "hint": [],
+      "answer": {
+        "type": "queens",
+        "cols": [
+          5,
+          3,
+          1,
+          6,
+          9,
+          4,
+          8,
+          2,
+          7
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/queens/949-answer/"
+    },
+    "tango": {
+      "status": "verified",
+      "number": "#789",
+      "hint": [],
+      "answer": {
+        "type": "tango",
+        "rows": [
+          [
+            "S",
+            "M",
+            "M",
+            "S",
+            "S",
+            "M"
+          ],
+          [
+            "M",
+            "M",
+            "S",
+            "S",
+            "M",
+            "S"
+          ],
+          [
+            "M",
+            "S",
+            "M",
+            "M",
+            "S",
+            "S"
+          ],
+          [
+            "S",
+            "M",
+            "S",
+            "S",
+            "M",
+            "M"
+          ],
+          [
+            "M",
+            "S",
+            "S",
+            "M",
+            "M",
+            "S"
+          ],
+          [
+            "S",
+            "S",
+            "M",
+            "M",
+            "S",
+            "M"
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/tango/789-answer/"
+    },
+    "zip": {
+      "status": "verified",
+      "number": "#628",
+      "hint": [],
+      "answer": {
+        "type": "zip",
+        "path": [
+          [
+            3,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/zip/628-answer/"
+    },
+    "mini-sudoku": {
+      "status": "verified",
+      "number": "#481",
+      "hint": [],
+      "answer": {
+        "type": "sudoku",
+        "rows": [
+          [
+            4,
+            5,
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            6,
+            2,
+            3,
+            5,
+            4,
+            1
+          ],
+          [
+            5,
+            3,
+            4,
+            1,
+            6,
+            2
+          ],
+          [
+            2,
+            1,
+            6,
+            3,
+            5,
+            4
+          ],
+          [
+            3,
+            6,
+            2,
+            4,
+            1,
+            5
+          ],
+          [
+            1,
+            4,
+            5,
+            6,
+            2,
+            3
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/mini-sudoku/481-answer/"
+    },
+    "patches": {
+      "status": "verified",
+      "number": "#263",
+      "hint": [],
+      "answer": {
+        "type": "patches",
+        "rects": [
+          [
+            1,
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            4
+          ],
+          [
+            1,
+            5,
+            5,
+            6
+          ],
+          [
+            1,
+            7,
+            2,
+            7
+          ],
+          [
+            3,
+            2,
+            7,
+            4
+          ],
+          [
+            3,
+            7,
+            7,
+            7
+          ],
+          [
+            6,
+            1,
+            7,
+            1
+          ],
+          [
+            6,
+            5,
+            7,
+            6
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/patches/263-answer/"
+    },
+    "wend": {
+      "status": "verified",
+      "number": "#180",
+      "hint": [],
+      "answer": {
+        "type": "words",
+        "words": [
+          "EUREKA",
+          "AWESOME",
+          "SURPRISE",
+          "HYPERBOLE",
+          "EXCLAMATION"
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/wend/180-answer/"
+    }
+  }
+}
