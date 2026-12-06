@@ -51,60 +51,556 @@
       "source": "https://walkthroughs.net/sumplete-answers"
     },
     "pinpoint": {
-      "status": "missing",
+      "status": "verified",
       "number": "#950",
       "hint": [],
-      "answer": null,
-      "source": "https://lianswers.com/linkedin/pinpoint/"
+      "answer": {
+        "type": "word",
+        "value": "Things you can grow"
+      },
+      "source": "https://lianswers.com/linkedin/pinpoint/950-answer/",
+      "clues": [
+        "Hair",
+        "Retirement savings",
+        "Your career (by learning skills)",
+        "A garden",
+        "Fingernails, unless clipped"
+      ]
     },
     "crossclimb": {
-      "status": "missing",
+      "status": "verified",
       "number": "#950",
       "hint": [],
-      "answer": null,
-      "source": "https://lianswers.com/linkedin/crossclimb/"
+      "answer": {
+        "type": "ladder",
+        "words": [
+          "COLD",
+          "BOLD",
+          "BOLT",
+          "BELT",
+          "BEAT",
+          "FEAT",
+          "FEET"
+        ],
+        "description": "Bookend phrase: COLD FEET."
+      },
+      "source": "https://lianswers.com/linkedin/crossclimb/950-answer/"
     },
     "queens": {
-      "status": "missing",
+      "status": "verified",
       "number": "#950",
       "hint": [],
-      "answer": null,
-      "source": "https://lianswers.com/linkedin/queens/"
+      "answer": {
+        "type": "queens",
+        "cols": [
+          1,
+          3,
+          6,
+          8,
+          5,
+          9,
+          4,
+          7,
+          2
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/queens/950-answer/"
     },
     "tango": {
-      "status": "missing",
+      "status": "verified",
       "number": "#790",
       "hint": [],
-      "answer": null,
-      "source": "https://lianswers.com/linkedin/tango/"
+      "answer": {
+        "type": "tango",
+        "rows": [
+          [
+            "S",
+            "M",
+            "M",
+            "S",
+            "M",
+            "S"
+          ],
+          [
+            "S",
+            "M",
+            "S",
+            "M",
+            "M",
+            "S"
+          ],
+          [
+            "M",
+            "S",
+            "M",
+            "S",
+            "S",
+            "M"
+          ],
+          [
+            "M",
+            "S",
+            "S",
+            "M",
+            "S",
+            "M"
+          ],
+          [
+            "S",
+            "M",
+            "M",
+            "S",
+            "M",
+            "S"
+          ],
+          [
+            "M",
+            "S",
+            "S",
+            "M",
+            "S",
+            "M"
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/tango/790-answer/"
     },
     "zip": {
-      "status": "missing",
+      "status": "verified",
       "number": "#629",
       "hint": [],
-      "answer": null,
-      "source": "https://lianswers.com/linkedin/zip/"
+      "answer": {
+        "type": "zip",
+        "path": [
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/zip/629-answer/"
     },
     "mini-sudoku": {
-      "status": "missing",
+      "status": "verified",
       "number": "#482",
       "hint": [],
-      "answer": null,
-      "source": "https://lianswers.com/linkedin/mini-sudoku/"
+      "answer": {
+        "type": "sudoku",
+        "rows": [
+          [
+            3,
+            4,
+            6,
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            2,
+            5,
+            6,
+            3,
+            4
+          ],
+          [
+            2,
+            6,
+            4,
+            3,
+            1,
+            5
+          ],
+          [
+            5,
+            1,
+            3,
+            4,
+            2,
+            6
+          ],
+          [
+            4,
+            3,
+            2,
+            5,
+            6,
+            1
+          ],
+          [
+            6,
+            5,
+            1,
+            2,
+            4,
+            3
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/mini-sudoku/482-answer/"
     },
     "patches": {
-      "status": "missing",
+      "status": "verified",
       "number": "#264",
       "hint": [],
-      "answer": null,
-      "source": "https://lianswers.com/linkedin/patches/"
+      "answer": {
+        "type": "patches",
+        "rects": [
+          [
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            3,
+            1,
+            7
+          ],
+          [
+            1,
+            8,
+            2,
+            8
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            6,
+            2,
+            7
+          ],
+          [
+            3,
+            1,
+            6,
+            2
+          ],
+          [
+            3,
+            6,
+            3,
+            8
+          ],
+          [
+            4,
+            6,
+            5,
+            8
+          ],
+          [
+            5,
+            3,
+            6,
+            3
+          ],
+          [
+            5,
+            4,
+            8,
+            5
+          ],
+          [
+            6,
+            6,
+            8,
+            6
+          ],
+          [
+            6,
+            7,
+            8,
+            8
+          ],
+          [
+            7,
+            1,
+            8,
+            1
+          ],
+          [
+            7,
+            2,
+            8,
+            3
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/patches/264-answer/"
     },
     "wend": {
-      "status": "missing",
+      "status": "verified",
       "number": "#181",
       "hint": [],
-      "answer": null,
-      "source": "https://lianswers.com/linkedin/wend/"
+      "answer": {
+        "type": "words",
+        "words": [
+          "GENTLE",
+          "MESSAGE",
+          "EVERYDAY",
+          "WILLPOWER",
+          "FRIENDSHIP"
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/wend/181-answer/"
     }
   }
 }
