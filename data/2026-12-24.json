@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-24",
+  "editorialNote": "Daily answers are imported on a best-effort basis, validated, and linked to the original reference. Missing results are never passed off as verified.",
+  "games": {
+    "crosswordle": {
+      "status": "guide",
+      "number": "Daily 7×7 / 9×9",
+      "hint": [
+        "Swap the scrambled letters into solved words."
+      ],
+      "answer": {
+        "type": "notice",
+        "title": "Daily grid not yet verified",
+        "value": "This is the tile-swapping Crosswordle at crosswordle.com. A validated completed board has not yet been imported. The daily solver link below may help."
+      },
+      "source": "https://crosswordle.com/"
+    },
+    "mathler": {
+      "status": "verified",
+      "number": "Normal",
+      "hint": [],
+      "answer": {
+        "type": "math",
+        "value": "12/2*3",
+        "target": 18,
+        "description": "Published independently for this exact date."
+      },
+      "source": "https://www.gfinityesports.com/article/answer-solution"
+    },
+    "wordle": {
+      "status": "verified",
+      "number": "#2014",
+      "hint": [],
+      "answer": {
+        "type": "word",
+        "value": "ABODE"
+      },
+      "source": "https://www.nytimes.com/svc/wordle/v2/2026-12-24.json"
+    },
+    "strands": {
+      "status": "missing",
+      "number": "#1026",
+      "answer": null,
+      "source": "https://walkthroughs.net/strands-answers/december-24-2026"
+    },
+    "sumplete": {
+      "status": "missing",
+      "number": "#1387",
+      "answer": null,
+      "source": "https://walkthroughs.net/sumplete-answers"
+    },
+    "pinpoint": {
+      "status": "verified",
+      "number": "#968",
+      "hint": [],
+      "answer": {
+        "type": "word",
+        "value": "Words associated with banks and banking"
+      },
+      "source": "https://lianswers.com/linkedin/pinpoint/968-answer/",
+      "clues": [
+        "Balance",
+        "Vault",
+        "Branch",
+        "Interest",
+        "Deposit or withdrawal"
+      ]
+    },
+    "crossclimb": {
+      "status": "verified",
+      "number": "#968",
+      "hint": [],
+      "answer": {
+        "type": "ladder",
+        "words": [
+          "DRAW",
+          "DRAG",
+          "BRAG",
+          "BRAT",
+          "BEAT",
+          "NEAT",
+          "NEAR"
+        ],
+        "description": "Bookend phrase: DRAW NEAR."
+      },
+      "source": "https://lianswers.com/linkedin/crossclimb/968-answer/"
+    },
+    "queens": {
+      "status": "verified",
+      "number": "#968",
+      "hint": [],
+      "answer": {
+        "type": "queens",
+        "cols": [
+          4,
+          7,
+          5,
+          2,
+          6,
+          3,
+          1
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/queens/968-answer/"
+    },
+    "tango": {
+      "status": "verified",
+      "number": "#808",
+      "hint": [],
+      "answer": {
+        "type": "tango",
+        "rows": [
+          [
+            "M",
+            "S",
+            "M",
+            "S",
+            "S",
+            "M"
+          ],
+          [
+            "M",
+            "M",
+            "S",
+            "S",
+            "M",
+            "S"
+          ],
+          [
+            "S",
+            "M",
+            "S",
+            "M",
+            "M",
+            "S"
+          ],
+          [
+            "S",
+            "S",
+            "M",
+            "M",
+            "S",
+            "M"
+          ],
+          [
+            "M",
+            "S",
+            "M",
+            "S",
+            "M",
+            "S"
+          ],
+          [
+            "S",
+            "M",
+            "S",
+            "M",
+            "S",
+            "M"
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/tango/808-answer/"
+    },
+    "zip": {
+      "status": "verified",
+      "number": "#647",
+      "hint": [],
+      "answer": {
+        "type": "zip",
+        "path": [
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/zip/647-answer/"
+    },
+    "mini-sudoku": {
+      "status": "verified",
+      "number": "#500",
+      "hint": [],
+      "answer": {
+        "type": "sudoku",
+        "rows": [
+          [
+            3,
+            6,
+            4,
+            5,
+            1,
+            2
+          ],
+          [
+            5,
+            2,
+            1,
+            6,
+            3,
+            4
+          ],
+          [
+            4,
+            3,
+            2,
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            6,
+            2,
+            4,
+            3
+          ],
+          [
+            2,
+            1,
+            3,
+            4,
+            6,
+            5
+          ],
+          [
+            6,
+            4,
+            5,
+            3,
+            2,
+            1
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/mini-sudoku/500-answer/"
+    },
+    "patches": {
+      "status": "verified",
+      "number": "#282",
+      "hint": [],
+      "answer": {
+        "type": "patches",
+        "rects": [
+          [
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            3,
+            2,
+            3
+          ],
+          [
+            1,
+            4,
+            4,
+            7
+          ],
+          [
+            3,
+            1,
+            7,
+            1
+          ],
+          [
+            3,
+            2,
+            4,
+            3
+          ],
+          [
+            5,
+            2,
+            5,
+            5
+          ],
+          [
+            5,
+            6,
+            6,
+            7
+          ],
+          [
+            6,
+            2,
+            7,
+            5
+          ],
+          [
+            7,
+            6,
+            7,
+            7
+          ]
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/patches/282-answer/"
+    },
+    "wend": {
+      "status": "verified",
+      "number": "#199",
+      "hint": [],
+      "answer": {
+        "type": "words",
+        "words": [
+          "ONION",
+          "BEYOND",
+          "ECONOMY",
+          "METRONOME"
+        ]
+      },
+      "source": "https://lianswers.com/linkedin/wend/199-answer/"
+    }
+  }
+}
